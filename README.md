@@ -140,3 +140,11 @@ This project is built for **research and educational purposes only**. It is not 
 - GitHub: [saivardhan-31](https://github.com/saivardhan-31)
 - LinkedIn: [saivardhanbalasani](https://www.linkedin.com/in/saivardhanbalasani)
 - Email: saivardhanbalasani33@gmail.com
+
+- 
+  &
+
+- - **Empati Harshit**
+  -  — GitHub: [empatiharshit28-cyber](https://github.com/empatiharshit28-cyber)
+  -  - LinkedIn: [harshit-empati](https://www.linkedin.com/in/harshit-empati)
+  - - Email: empatiharshit28@gmail.com
