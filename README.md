@@ -68,12 +68,13 @@ Benign / Malignant
 - pip
 - Minimum Intel i3 processor (a GPU is recommended for faster training)
 
+
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/saivardhan-31/<your-repo-name>.git
-cd <your-repo-name>
+git clone [https://github.com/empatiharshit28-cyber/lung-cancer-detection-by-neural-networks.git](https://github.com/empatiharshit28-cyber/lung-cancer-detection-by-neural-networks.git)
+cd lung-cancer-detection-by-neural-networks
 
 # (Optional) create a virtual environment
 python -m venv venv
@@ -82,7 +83,6 @@ venv\Scripts\activate        # Windows
 
 # Install dependencies
 pip install -r requirements.txt
-```
 
 ### Run the application
 
@@ -135,12 +135,7 @@ This project is built for **research and educational purposes only**. It is not 
 
 ## 👤 Author
 
-**Sai Vardhan Balasani**
 
-- GitHub: [saivardhan-31](https://github.com/saivardhan-31)
-- LinkedIn: [saivardhanbalasani](https://www.linkedin.com/in/saivardhanbalasani)
-- Email: saivardhanbalasani33@gmail.com
-- &
 - **Empati Harshit**
 - GitHub: [empatiharshit28-cyber](https://github.com/empatiharshit28-cyber)
 - LinkedIn: [harshit-empati](https://www.linkedin.com/in/harshit-empati)
